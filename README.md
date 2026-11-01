@@ -1,5 +1,15 @@
 <h1 align="center">LiveGardenTVPlus – IPTV Player for Windows</h1>
 
+<div align="center">
+  <br>
+  <h3>🌐 Want to watch online without installing?</h3>
+  <p>Try the <b>Web App</b>! No installation required. Watch TV channels and webcams directly in your browser.</p>
+  <a href="https://ownerplugins.github.io/TVGarden/">
+    <img src="https://img.shields.io/badge/▶_Launch_TV_Garden_Web_App-success?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Launch Web App">
+  </a>
+  <br><br>
+</div>
+
 <p align="center">
   <img src="https://img.shields.io/badge/release-v3.0-blue" alt="Release">
 
@@ -1075,3 +1085,4 @@ For questions or suggestions, visit the [GitHub repository](https://github.com/O
 ---
 
 *Happy streaming!* 🎥
+```
